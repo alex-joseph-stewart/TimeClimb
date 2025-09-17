@@ -7,7 +7,7 @@ function SignUpForm() {
 
     return (
         <div>
-            This is the Sign Up Page
+            Welcome to TimeClimb!
         </div>
     )
 }
